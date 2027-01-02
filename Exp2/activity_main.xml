@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#101A16">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CALCI"
+            android:textColor="#50C878"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="8dp" />
+
+        <EditText
+            android:id="@+id/display"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:hint="Enter expression"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#AAB5AE"
+            android:textSize="22sp"
+            android:backgroundTint="#50C878"
+            android:inputType="none"
+            android:cursorVisible="true"
+            android:focusable="true"
+            android:singleLine="true"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/result"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="= 0"
+            android:textColor="#50C878"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center_vertical|end"
+            android:padding="8dp"
+            android:singleLine="true" />
+
+        <!-- Scientific Row 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSin"
+                style="@style/CalcBtn"
+                android:backgroundTint="#24513D"
+                android:text="sin" />
+
+            <Button
+                android:id="@+id/btnCos"
+                style="@style/CalcBtn"
+                android:backgroundTint="#24513D"
+                android:text="cos" />
+
+            <Button
+                android:id="@+id/btnTan"
+                style="@style/CalcBtn"
+                android:backgroundTint="#24513D"
+                android:text="tan" />
+
+            <Button
+                android:id="@+id/btnSqrt"
+                style="@style/CalcBtn"
+                android:backgroundTint="#24513D"
+                android:text="√" />
+        </LinearLayout>
+
+        <!-- Scientific Row 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPow"
+                style="@style/CalcBtn"
+                android:backgroundTint="#24513D"
+                android:text="^" />
+
+            <Button
+                android:id="@+id/btnLog"
+                style="@style/CalcBtn"
+                android:backgroundTint="#24513D"
+                android:text="log" />
+
+            <Button
+                android:id="@+id/btnLn"
+                style="@style/CalcBtn"
+                android:backgroundTint="#24513D"
+                android:text="ln" />
+
+            <Button
+                android:id="@+id/btnMod"
+                style="@style/CalcBtn"
+                android:backgroundTint="#24513D"
+                android:text="mod" />
+        </LinearLayout>
+
+        <!-- Number Row 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn7"
+                style="@style/CalcBtn"
+                android:text="7" />
+
+            <Button
+                android:id="@+id/btn8"
+                style="@style/CalcBtn"
+                android:text="8" />
+
+            <Button
+                android:id="@+id/btn9"
+                style="@style/CalcBtn"
+                android:text="9" />
+
+            <Button
+                android:id="@+id/btnDivide"
+                style="@style/CalcBtn"
+                android:backgroundTint="#50C878"
+                android:text="/" />
+        </LinearLayout>
+
+        <!-- Number Row 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn4"
+                style="@style/CalcBtn"
+                android:text="4" />
+
+            <Button
+                android:id="@+id/btn5"
+                style="@style/CalcBtn"
+                android:text="5" />
+
+            <Button
+                android:id="@+id/btn6"
+                style="@style/CalcBtn"
+                android:text="6" />
+
+            <Button
+                android:id="@+id/btnMultiply"
+                style="@style/CalcBtn"
+                android:backgroundTint="#50C878"
+                android:text="*" />
+        </LinearLayout>
+
+        <!-- Number Row 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn1"
+                style="@style/CalcBtn"
+                android:text="1" />
+
+            <Button
+                android:id="@+id/btn2"
+                style="@style/CalcBtn"
+                android:text="2" />
+
+            <Button
+                android:id="@+id/btn3"
+                style="@style/CalcBtn"
+                android:text="3" />
+
+            <Button
+                android:id="@+id/btnMinus"
+                style="@style/CalcBtn"
+                android:backgroundTint="#50C878"
+                android:text="-" />
+        </LinearLayout>
+
+        <!-- Number Row 4 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnClear"
+                style="@style/CalcBtn"
+                android:backgroundTint="#B94A48"
+                android:text="AC" />
+
+            <Button
+                android:id="@+id/btn0"
+                style="@style/CalcBtn"
+                android:text="0" />
+
+            <Button
+                android:id="@+id/btnDot"
+                style="@style/CalcBtn"
+                android:text="." />
+
+            <Button
+                android:id="@+id/btnPlus"
+                style="@style/CalcBtn"
+                android:backgroundTint="#50C878"
+                android:text="+" />
+        </LinearLayout>
+
+        <!-- Equals Button -->
+        <Button
+            android:id="@+id/btnEquals"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_margin="5dp"
+            android:text="="
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#50C878" />
+
+    </LinearLayout>
+</ScrollView>
